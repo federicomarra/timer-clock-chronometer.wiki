@@ -1,5 +1,4 @@
-# timer-clock-chronometer
-Welcome to the timer-clock-chronometer wiki!
+# timer-clock-chronometer wiki
 
 <!-- all the badges are imported from img.shields.io -->
 [![C++](https://img.shields.io/badge/-c++-black?logo=c%2B%2B&)](https://cplusplus.com)
